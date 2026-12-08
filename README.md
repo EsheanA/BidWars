@@ -13,7 +13,7 @@ room events, and prepares narrated items while players bid.
 
 **TypeScript · React · Node.js · Express · Socket.IO · Redis · MongoDB · Grok · Lemonfox TTS**
 
-**Measured locally:** next-item preparation during bidding reduced the mean
+Next-item preparation during bidding reduced the mean
 server-side gap between rounds from **24.61 s to 0.96 s (~96%)**, across two
 transitions per version. [Results and scope](#measured-round-transition-improvement).
 
